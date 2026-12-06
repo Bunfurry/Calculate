@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "Мой бюджет — траты и копилка",
+  "short_name": "Мой бюджет",
+  "lang": "ru",
+  "description": "Личный бюджет, учёт расходов и копилка. Работает без интернета после первой загрузки.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10141d",
+  "theme_color": "#10141d",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
